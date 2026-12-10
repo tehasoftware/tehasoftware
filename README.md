@@ -65,16 +65,21 @@ const teha = {
 ## GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=tehasoftware&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tehasoftware&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Top languages" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tehasoftware&theme=tokyonight" alt="Profile details" />
+</p>
+
+<p align="center">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tehasoftware&theme=tokyonight" alt="Stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=tehasoftware&theme=tokyonight&utcOffset=7" alt="Productive time" />
+</p>
+
+<p align="center">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tehasoftware&theme=tokyonight" alt="Top languages by repo" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tehasoftware&theme=tokyonight" alt="Top languages by commit" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=tehasoftware&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=tehasoftware&bg_color=0D1117&color=C9D1D9&line=38BDF8&point=FFFFFF&area=true&area_color=38BDF8&hide_border=true&custom_title=Contribution%20activity" alt="Activity graph" />
 </p>
 
 ## Let's work together

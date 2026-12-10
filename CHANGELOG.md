@@ -3,6 +3,13 @@
 Mọi thay đổi đáng chú ý của profile README `tehasoftware/tehasoftware` được ghi tại đây.
 Phiên bản theo [SemVer](https://semver.org/).
 
+## [1.0.1] — 2026-12-10
+Sửa các thẻ thống kê GitHub bị lỗi không hiển thị.
+
+### Sửa lỗi
+- Thẻ stats / top languages (github-readme-stats.vercel.app) trả 503 và biểu đồ hoạt động (github-readme-activity-graph) trả 402 — các instance công cộng đã hết hạn mức/ngừng hoạt động, nên trên profile hiện ảnh vỡ.
+- Đã thay bằng github-profile-summary-cards (profile details, stats, giờ commit theo UTC+7, ngôn ngữ theo repo và theo commit); giữ thẻ streak (demolab) vì vẫn hoạt động. Đã kiểm tra mọi URL ảnh trả 200.
+
 ## [1.0.0] — 2026-12-10
 Thay template mặc định của GitHub bằng profile README hoàn chỉnh cho TEHA Software.
 
